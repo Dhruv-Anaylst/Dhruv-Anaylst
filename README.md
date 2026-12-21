@@ -1,27 +1,41 @@
 # Dhruv Agnihotri
 
-**MCA Student, Software Engineering | Data Analytics & Applied Machine Learning**
+**IT audit · Data analytics · Applied machine learning**
 
-I use Python and SQL to explore data and build practical machine-learning projects. My work spans exploratory analysis, prediction, natural language processing, recommendation systems, and time-series forecasting.
+I’m an MCA student specializing in software engineering. I use Python and SQL to check whether the data behind a report supports the decision it recommends.
 
-## Focus areas
+[Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst) · [Cybersecurity audit projects](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio)
 
-- **Data analytics:** Python, SQL, exploratory data analysis
-- **Applied machine learning:** classification, NLP, recommendation, time-series forecasting
+## Featured work · Can a balanced ledger hide errors?
 
-## Selected projects
+In my [simulated payments audit](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/14-Payment-Reconciliation), the platform, processor and ledger each report six USD entries totaling $301. A transaction-level reconciliation finds a duplicate posting, a missing posting and two offsetting differences.
 
-- [Retail Sales EDA](https://github.com/Dhruv-Anaylst/retail-sales-eda) — explores retail sales data and highlights patterns.
-- [Customer Churn Prediction](https://github.com/Dhruv-Anaylst/customer-churn-prediction) — a Python project for churn analysis and prediction.
-- [E-commerce SQL Analytics](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics) — SQL queries and analysis for e-commerce data.
-- [BERT Sentiment Analyzer](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert) — text sentiment classification using a BERT-based model.
-- [Movie Recommender App](https://github.com/Dhruv-Anaylst/movie-recommender-app) — a Streamlit app for exploring movie recommendations.
-- [Stock Forecasting](https://github.com/Dhruv-Anaylst/stock-forecasting-lstm) — a chronological holdout comparison of ARIMA, Prophet, and LSTM forecasts.
+[![Ledger minus platform. Four differences of minus 5, plus 5, plus 18 and minus 18 dollars cancel out in the total.](https://raw.githubusercontent.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/main/14-Payment-Reconciliation/variance.svg)](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/14-Payment-Reconciliation)
 
-## Opportunities
+[Inspect the SQL](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/blob/main/14-Payment-Reconciliation/reconcile.sql) · [Trace individual payments](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/blob/main/14-Payment-Reconciliation/results.csv) · [Reproduce the analysis](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/blob/main/REVIEW.md)
 
-Open to entry-level opportunities in data analytics and applied machine learning.
+## Security and assurance
 
-## Connect
+The [audit portfolio](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) uses fictional records, repeatable tests and documented decisions. These are learning projects built with AI assistance.
 
-[Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst)
+| Question | Project | Technique |
+|---|---|---|
+| Why does a payment conflict remain after removing a grant? | [Entitlement graph](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/09-Entitlement-Graph) | Nested permissions, entity scope and waiver reviews |
+| Should a more accurate model go live? | [Model governance](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/13-Model-Governance) | Paired predictions, urgent-case recall and staffing limits |
+| Which service recovers last when systems share a crew? | [Resilience simulation](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/11-Resilience-Simulation) | Dependency scheduling and sensitivity analysis |
+| What evidence would justify closing a finding? | [Remediation retest](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/12-Closure-Retest) | Release approvals, gateway logs and recovery drills |
+
+[All 14 workstreams](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) · [Interactive downloads](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/releases/latest) · [Automated checks](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/actions/workflows/verify.yml)
+
+## Data and machine learning
+
+| Project | What to explore |
+|---|---|
+| [E-commerce SQL analytics](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics) | Customer cohorts, retention and segmentation by recency, frequency and monetary value |
+| [Customer churn](https://github.com/Dhruv-Anaylst/customer-churn-prediction) | Telecom churn classification and a separate prediction workflow |
+| [Stock forecasting](https://github.com/Dhruv-Anaylst/stock-forecasting-lstm) | ARIMA, Prophet and LSTM compared with a persistence baseline on a chronological holdout |
+| [BERT sentiment analysis](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert) | Multiclass product review classification using a fine-tuned transformer |
+| [Movie recommendations](https://github.com/Dhruv-Anaylst/movie-recommender-app) | Content similarity and collaborative filtering in a Streamlit application |
+| [Retail sales analysis](https://github.com/Dhruv-Anaylst/retail-sales-eda) | Product categories and seasonal patterns in transaction data |
+
+I’m open to entry-level opportunities in **technology risk, IT audit, analytics and applied ML**. [Connect on LinkedIn](https://linkedin.com/in/dhruv-analyst).
