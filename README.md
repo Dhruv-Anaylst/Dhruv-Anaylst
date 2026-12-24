@@ -2,7 +2,7 @@
 
 **IT audit · Data analytics · Applied machine learning**
 
-I’m an MCA student specializing in software engineering. I use Python and SQL to check whether the data behind a report supports the decision it recommends.
+I have a BCA and I’m studying software engineering in an MCA program. I use Python and SQL to check whether the data behind a report supports the decision it recommends.
 
 [Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst) · [Cybersecurity audit projects](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio)
 
@@ -29,13 +29,19 @@ The [audit portfolio](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portf
 
 ## Data and machine learning
 
-| Project | What to explore |
-|---|---|
-| [E-commerce SQL analytics](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics) | Customer cohorts, retention and segmentation by recency, frequency and monetary value |
-| [Customer churn](https://github.com/Dhruv-Anaylst/customer-churn-prediction) | Telecom churn classification and a separate prediction workflow |
-| [Stock forecasting](https://github.com/Dhruv-Anaylst/stock-forecasting-lstm) | ARIMA, Prophet and LSTM compared with a persistence baseline on a chronological holdout |
-| [BERT sentiment analysis](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert) | Multiclass product review classification using a fine-tuned transformer |
-| [Movie recommendations](https://github.com/Dhruv-Anaylst/movie-recommender-app) | Content similarity and collaborative filtering in a Streamlit application |
-| [Retail sales analysis](https://github.com/Dhruv-Anaylst/retail-sales-eda) | Product categories and seasonal patterns in transaction data |
+These six studies use synthetic data. Each repository includes the input or generator, analysis code, charts and automated tests. I use them to explore decisions a team could make under uncertainty.
+
+| Study | What I found | Evidence |
+|---|---|---|
+| [Marketplace SQL](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics) | Holiday net sales rose 27.7% while contribution fell 32.8%. I traced the change through discounts, returns and costs. | [Contribution bridge](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics/blob/main/reports/figures/holiday_bridge.svg) |
+| [Customer retention](https://github.com/Dhruv-Anaylst/customer-churn-prediction) | The highest-ranked 20% of accounts included 140 of 339 churners. A pilot would test whether calling them helps. | [Capacity curve](https://github.com/Dhruv-Anaylst/customer-churn-prediction/blob/main/reports/demo/campaign.png) |
+| [Review classification](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert) | BERT made six more correct predictions than TF–IDF but misread 11 positive reviews as negative. | [Confusion matrices](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert/blob/main/reports/figures/confusion.png) |
+| [Forecast evaluation](https://github.com/Dhruv-Anaylst/stock-forecasting-lstm) | ARIMA beat the last close in 11 of 20 blocks. Its average lead was too small to be convincing. | [Paired errors](https://github.com/Dhruv-Anaylst/stock-forecasting-lstm/blob/main/reports/figures/comparison.png) |
+| [Movie recommendations](https://github.com/Dhruv-Anaylst/movie-recommender-app) | Replaying 195 viewers’ histories put audience similarity ahead of a hybrid on the ranking metric NDCG@5. | [Ranking comparison](https://github.com/Dhruv-Anaylst/movie-recommender-app/blob/main/reports/ranking.png) |
+| [Retail margins](https://github.com/Dhruv-Anaylst/retail-sales-eda) | Every category improved, yet the overall margin fell 5.04 percentage points as sales shifted toward furniture. | [Sales mix](https://github.com/Dhruv-Anaylst/retail-sales-eda/blob/main/reports/figures/mix.png) |
+
+## Model validation
+
+Three classroom studies explore what can change a reported score. The [housing experiment](https://github.com/Dhruv-Anaylst/california_house_price_prediction_model) holds out entire geographic areas. The [loan label study](https://github.com/Dhruv-Anaylst/Loan_Prediction_Modell) measures the effect of missing credit history. The [heart dataset study](https://github.com/Dhruv-Anaylst/heart_disease_prediction) tracks duplicate rows and classification errors across thresholds.
 
 I’m open to entry-level opportunities in **technology risk, IT audit, analytics and applied ML**. [Connect on LinkedIn](https://linkedin.com/in/dhruv-analyst).
