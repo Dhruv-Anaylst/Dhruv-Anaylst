@@ -1,0 +1,111 @@
+[
+  {
+    "project": "Cybersecurity-Audit-Portfolio",
+    "title": "Payment reconciliation",
+    "sources": {
+      "14-Payment-Reconciliation/results.csv": "348fb09eb64bc9c71a0bdc02b74c71dec4916ee7",
+      "14-Payment-Reconciliation/reconcile.sql": null,
+      "14-Payment-Reconciliation/test_settlement.py": null,
+      "PROJECT-BRIEF.pdf": "7e683311e509c409a0a07710aab2e0a730234af5"
+    }
+  },
+  {
+    "project": "ecommerce-sql-analytics",
+    "title": "Marketplace economics",
+    "sources": {
+      "reports/tables/holiday_bridge.csv": "b4737838e3ef2c21d80242c511254fb3f62ba2f7",
+      "sql/00_order_fact.sql": null,
+      "tests/test_analysis.py": null,
+      "PROJECT-BRIEF.pdf": "600c62fee8a623c09ca234fc2ee39dfa4c076b98"
+    }
+  },
+  {
+    "project": "customer-churn-prediction",
+    "title": "Retention capacity",
+    "sources": {
+      "reports/demo/capacity.csv": "2230ef05312784ab9158319b6665fa93f07ad8e6",
+      "src/retention.py": null,
+      "tests/test_retention.py": null,
+      "PROJECT-BRIEF.pdf": "bd832b99821c29fa3d81853cd40ed4d3f5c7bcab"
+    }
+  },
+  {
+    "project": "retail-sales-eda",
+    "title": "Retail margin mix",
+    "sources": {
+      "reports/bridge.csv": "7ccc8f97bd770ef8a905d3b07e1f5c902c74fbfd",
+      "src/margin.py": null,
+      "tests/test_margin.py": null,
+      "PROJECT-BRIEF.pdf": "994a27f1c1c4725295f9e53ded1caa733514344f"
+    }
+  },
+  {
+    "project": "sentiment-analyzer-bert",
+    "title": "Sentiment classification",
+    "sources": {
+      "reports/metrics.csv": "4a6178cb2b7ceeeb4ca0d479f74cac5bb4f755af",
+      "src/analysis.py": null,
+      "tests/test_study.py": null,
+      "PROJECT-BRIEF.pdf": "3f2c6fdd22755f6e13849f3161fc2ad32dfd39a4"
+    }
+  },
+  {
+    "project": "stock-forecasting-lstm",
+    "title": "Forecast validation",
+    "sources": {
+      "reports/paired.csv": "5184828b3c9745e0dd373822e03cf14af9898cca",
+      "src/benchmark.py": null,
+      "tests/test_benchmark.py": null,
+      "PROJECT-BRIEF.pdf": "edf977aadfff2070d6a7f30f6f92da599b6fff8b"
+    }
+  },
+  {
+    "project": "california_house_price_prediction_model",
+    "title": "Geographic validation",
+    "sources": {
+      "reports/summary.csv": "ac13daf543ea5b4fca895166828b07b0795a9d9b",
+      "study.py": null,
+      "tests/test_study.py": null,
+      "PROJECT-BRIEF.pdf": "521621461e08c7c30183d0b095e5e9d66df5a7cd"
+    }
+  },
+  {
+    "project": "Loan_Prediction_Modell",
+    "title": "Missing-data analysis",
+    "sources": {
+      "reports/slices.csv": "06fed758a73c9d2e63265544640bb2f6b5c80847",
+      "study.py": null,
+      "tests/test_study.py": null,
+      "PROJECT-BRIEF.pdf": "3394634999dbc0d6756e9d96e72458d17592f298"
+    }
+  },
+  {
+    "project": "heart_disease_prediction",
+    "title": "Classification thresholds",
+    "sources": {
+      "reports/thresholds.csv": "3cf6803d1ae98f92821dc194c3c6d5376a20abf0",
+      "study.py": null,
+      "tests/test_study.py": null,
+      "PROJECT-BRIEF.pdf": "138bcbbc6694ebda26227744940b333233b1b39a"
+    }
+  },
+  {
+    "project": "movie-recommender-app",
+    "title": "Movie recommendations",
+    "sources": {
+      "reports/test.csv": "8794308bd0636055e71f913cad07ab5ef0457b24",
+      "src/recommender.py": null,
+      "tests/test_rankings.py": null,
+      "PROJECT-BRIEF.pdf": "17f2384b7d592066ad34c9480020261d1fd29570"
+    }
+  },
+  {
+    "project": "Hari_Om_Construction",
+    "title": "Construction website",
+    "sources": {
+      "README.md": null,
+      "index.html": null,
+      ".github/tests/test_site.py": null
+    }
+  }
+]

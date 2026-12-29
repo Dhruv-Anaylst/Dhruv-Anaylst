@@ -1,14 +1,20 @@
-# Dhruv Agnihotri
+[![Dhruv Agnihotri • IT audit, data analytics and applied machine learning](https://raw.githubusercontent.com/Dhruv-Anaylst/Dhruv-Anaylst/main/portfolio/cover.svg)](https://github.com/Dhruv-Anaylst/Dhruv-Anaylst/blob/main/portfolio/Dhruv-Agnihotri-Projects.pdf)
 
-**IT audit · Data analytics · Applied machine learning**
+**[Explore 11 projects in one PDF](https://github.com/Dhruv-Anaylst/Dhruv-Anaylst/blob/main/portfolio/Dhruv-Agnihotri-Projects.pdf)** · [Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst)
 
-I have a BCA and I’m studying software engineering in an MCA program. I use Python and SQL to check whether the data behind a report supports the decision it recommends.
+I use Python and SQL to investigate discrepancies, test assumptions and explain which decisions the evidence supports. I have a BCA and I’m studying software engineering in an MCA program. I’m open to entry-level roles in IT audit, analytics and applied ML.
 
-[Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst) · [Cybersecurity audit projects](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio)
+## Three places to start
 
-## Featured work · Can a balanced ledger hide errors?
+| If you’re interested in | Start with | Inspect the evidence |
+|---|---|---|
+| Technology risk | [Why three matching totals conceal four payment errors](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) | [Reconciliation SQL](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/blob/main/14-Payment-Reconciliation/reconcile.sql) |
+| Data analytics | [How sales rose 27.7% while contribution fell 32.8%](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics) | [Quarterly bridge](https://github.com/Dhruv-Anaylst/ecommerce-sql-analytics/blob/main/reports/tables/holiday_bridge.csv) |
+| Applied ML | [Who gets one of 280 available calls](https://github.com/Dhruv-Anaylst/customer-churn-prediction) | [Capacity and recall](https://github.com/Dhruv-Anaylst/customer-churn-prediction/blob/main/reports/demo/capacity.csv) |
 
-In my [simulated payments audit](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/14-Payment-Reconciliation), the platform, processor and ledger each report six USD entries totaling $301. A transaction-level reconciliation finds a duplicate posting, a missing posting and two offsetting differences.
+## A closer look at payment reconciliation
+
+In a simulated payments audit, the platform, processor and ledger each reported six USD entries totaling **$301**. Checking individual movements uncovered a duplicate posting, a missing posting and two offsetting differences. I would hold sign-off until each exception has been traced and retested.
 
 [![Ledger minus platform. Four differences of minus 5, plus 5, plus 18 and minus 18 dollars cancel out in the total.](https://raw.githubusercontent.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/main/14-Payment-Reconciliation/variance.svg)](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/14-Payment-Reconciliation)
 
@@ -44,4 +50,9 @@ These six studies use synthetic data. Each repository includes the input or gene
 
 Three classroom studies explore what can change a reported score. The [housing experiment](https://github.com/Dhruv-Anaylst/california_house_price_prediction_model) holds out entire geographic areas. The [loan label study](https://github.com/Dhruv-Anaylst/Loan_Prediction_Modell) measures the effect of missing credit history. The [heart dataset study](https://github.com/Dhruv-Anaylst/heart_disease_prediction) tracks duplicate rows and classification errors across thresholds.
 
-I’m open to entry-level opportunities in **technology risk, IT audit, analytics and applied ML**. [Connect on LinkedIn](https://linkedin.com/in/dhruv-analyst).
+## Applications
+
+- **[Movie discovery](https://github.com/Dhruv-Anaylst/movie-recommender-app)** uses the same ranking engine in Streamlit, FastAPI and the offline evaluation. [Inspect the engine](https://github.com/Dhruv-Anaylst/movie-recommender-app/blob/main/src/recommender.py) or [review the interface tests](https://github.com/Dhruv-Anaylst/movie-recommender-app/blob/main/tests/test_interfaces.py).
+- **[Hari Om Construction](https://hariomconstruction.in/)** is a live company website with a public project gallery and a separate office workspace. [Review the architecture](https://github.com/Dhruv-Anaylst/Hari_Om_Construction) and [offline website tests](https://github.com/Dhruv-Anaylst/Hari_Om_Construction/blob/main/.github/tests/test_site.py).
+
+[Download the project casebook](https://raw.githubusercontent.com/Dhruv-Anaylst/Dhruv-Anaylst/main/portfolio/Dhruv-Agnihotri-Projects.pdf) · [Connect on LinkedIn](https://linkedin.com/in/dhruv-analyst)

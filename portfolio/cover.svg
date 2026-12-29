@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 216" width="1040" height="216" role="img" aria-labelledby="title desc">
+<title id="title">Dhruv Agnihotri</title>
+<desc id="desc">IT audit, data analytics and applied machine learning</desc>
+<defs>
+  <linearGradient id="surface" x1="0" y1="0" x2="1" y2=".6">
+    <stop stop-color="#102b3f"/><stop offset="1" stop-color="#12394c"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#5ca09e" opacity=".4"/></pattern>
+</defs>
+<rect width="1040" height="216" rx="15" fill="url(#surface)"/>
+<rect x="672" y="8" width="356" height="200" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <g fill="#89edcc">
+    <rect x="44" y="47" width="6" height="10" rx="1.5"/>
+    <rect x="54" y="40" width="6" height="17" rx="1.5" fill="#aec9ff"/>
+    <rect x="64" y="32" width="6" height="25" rx="1.5"/>
+    <text x="87" y="54" font-size="17" letter-spacing="3" font-weight="bold">PROJECT PORTFOLIO</text>
+  </g>
+  <text x="41" y="124" font-family="Georgia,DejaVu Serif,serif" font-size="60" letter-spacing="-1.5" fill="#fff">Dhruv Agnihotri</text>
+  <text x="44" y="175" font-size="23" fill="#d6e7f2">IT audit  ·  Data analytics  ·  Applied machine learning</text>
+</g>
+<g>
+<rect x="713" y="158" width="16" height="24" rx="3" fill="#36758c"/>
+<rect x="741" y="133" width="16" height="49" rx="3" fill="#36758c"/>
+<rect x="769" y="146" width="16" height="36" rx="3" fill="#5076af"/>
+<rect x="797" y="110" width="16" height="72" rx="3" fill="#5076af"/>
+<rect x="825" y="121" width="16" height="61" rx="3" fill="#64c3b3"/>
+<rect x="853" y="87" width="16" height="95" rx="3" fill="#64c3b3"/>
+<rect x="881" y="102" width="16" height="80" rx="3" fill="#428989"/>
+<rect x="909" y="63" width="16" height="119" rx="3" fill="#428989"/>
+<rect x="937" y="78" width="16" height="104" rx="3" fill="#88eaca"/>
+<rect x="965" y="33" width="16" height="149" rx="3" fill="#88eaca"/>
+</g>
+</svg>

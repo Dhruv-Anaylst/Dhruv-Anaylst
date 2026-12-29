@@ -1,16 +1,28 @@
 """Verify project links as an anonymous reader. Never use a private GitHub token."""
+
 import json
 import re
 from pathlib import Path
-from urllib.request import Request, urlopen
+from time import sleep
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 
 
 def public_json(path):
-    req = Request("https://api.github.com/repos/Dhruv-Anaylst/" + path,
-                  headers={"User-Agent": "portfolio-link-check"})
-    with urlopen(req, timeout=25) as response:
-        return json.load(response)
+    req = Request(
+        "https://api.github.com/repos/Dhruv-Anaylst/" + path,
+        headers={"User-Agent": "portfolio-link-check"},
+    )
+    for attempt in range(3):
+        try:
+            with urlopen(req, timeout=25) as response:
+                return json.load(response)
+        except (HTTPError, URLError, TimeoutError) as exc:
+            if attempt == 2 or (isinstance(exc, HTTPError) and exc.code < 500):
+                raise
+            sleep(2**attempt)
 
 
 def targets(text):
@@ -36,13 +48,31 @@ def targets(text):
 
 def main():
     projects = targets(Path("README.md").read_text(encoding="utf8"))
-    if not projects:
-        raise ValueError("No project links found")
+    local = projects.pop("Dhruv-Anaylst", set())
+    book = Path("portfolio/Dhruv-Agnihotri-Projects.pdf")
+    if book.as_posix() not in local or any(not Path(name).is_file() for name in local):
+        raise ValueError("Check the links to the PDF casebook and cover")
+    if not book.read_bytes().startswith(b"%PDF-"):
+        raise ValueError("Invalid casebook")
+    ElementTree.parse("portfolio/cover.svg")
+    entries = json.loads(Path("portfolio/sources.json").read_text(encoding="utf8"))
+    sources = {case["project"]: case["sources"] for case in entries}
+    if not projects or len(sources) != len(entries) or set(sources) != set(projects):
+        raise ValueError("Check that the public project list and the casebook agree")
     for repo, paths in projects.items():
+        paths.update(sources[repo])
         result = public_json(f"{repo}/git/trees/main?recursive=1")
-        if result["truncated"] or paths - {item["path"] for item in result["tree"]}:
-            raise ValueError(f"Check the README paths for {repo}")
-    print(f"Verified {len(projects)} public projects and {sum(map(len, projects.values()))} paths.")
+        tree = {item["path"]: item["sha"] for item in result["tree"]}
+        if result["truncated"] or paths - tree.keys():
+            raise ValueError(f"Check the project paths for {repo}")
+        for name, expected in sources[repo].items():
+            if expected and tree[name] != expected:
+                raise ValueError(
+                    f"Review the published case against the updated {repo}/{name}"
+                )
+    print(
+        f"Verified {len(projects)} public projects and {sum(map(len, projects.values()))} project paths."
+    )
 
 
 if __name__ == "__main__":
