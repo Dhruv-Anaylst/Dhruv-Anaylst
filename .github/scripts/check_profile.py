@@ -62,7 +62,7 @@ def targets(text):
             paths.add("/".join(rest[2:]))
         elif rest[:2] == ["actions", "workflows"]:
             paths.add(".github/workflows/" + rest[-1])
-        elif rest and rest != ["releases", "latest"]:
+        elif rest and rest != ["archive", "refs", "heads", "main.zip"]:
             raise ValueError("Unrecognized project link")
     return found
 

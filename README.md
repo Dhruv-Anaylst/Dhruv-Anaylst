@@ -22,7 +22,7 @@ In a simulated payments audit, the platform, processor and ledger each reported 
 
 ## Security and assurance
 
-The [audit portfolio](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) uses fictional records, repeatable tests and documented decisions. These are learning projects built with AI assistance.
+The [audit portfolio](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) uses fictional records, repeatable tests and documented decisions.
 
 | Question | Project | Technique |
 |---|---|---|
@@ -31,7 +31,7 @@ The [audit portfolio](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portf
 | Which service recovers last when systems share a crew? | [Resilience simulation](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/11-Resilience-Simulation) | Dependency scheduling and sensitivity analysis |
 | What evidence would justify closing a finding? | [Remediation retest](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/tree/main/12-Closure-Retest) | Release approvals, gateway logs and recovery drills |
 
-[All 14 workstreams](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) · [Interactive downloads](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/releases/latest) · [Automated checks](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/actions/workflows/verify.yml)
+[All 14 workstreams](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio) · [Case files and offline tools (ZIP)](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/archive/refs/heads/main.zip) · [Automated checks](https://github.com/Dhruv-Anaylst/Cybersecurity-Audit-Portfolio/actions/workflows/verify.yml)
 
 ## Data and machine learning
 
