@@ -10,19 +10,40 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 
-def public_json(path):
+def fetch(url):
     req = Request(
-        "https://api.github.com/repos/Dhruv-Anaylst/" + path,
+        url,
         headers={"User-Agent": "portfolio-link-check"},
     )
     for attempt in range(3):
         try:
             with urlopen(req, timeout=25) as response:
-                return json.load(response)
+                return response.read()
         except (HTTPError, URLError, TimeoutError) as exc:
             if attempt == 2 or (isinstance(exc, HTTPError) and exc.code < 500):
                 raise
             sleep(2**attempt)
+
+
+def public_json(path):
+    return json.loads(fetch("https://api.github.com/repos/Dhruv-Anaylst/" + path))
+
+
+def check_showcase(projects, book):
+    address = "https://dhruvagnihotri.cv/projects/"
+    if address not in Path("README.md").read_text(encoding="utf8"):
+        raise ValueError("Missing live portfolio link")
+    html = fetch(address).decode("utf8")
+    if f'<link rel="canonical" href="{address}">' not in html:
+        raise ValueError("The projects route returned an unexpected page")
+    linked = set(
+        re.findall(r'href="https://github.com/Dhruv-Anaylst/([a-zA-Z0-9_.-]+)"', html)
+    )
+    if linked != projects or html.count("<section data-case=") != len(projects):
+        raise ValueError("The live case studies and GitHub project index differ")
+    if fetch(address + book.name) != book.read_bytes():
+        raise ValueError("The live download differs from the GitHub casebook")
+    print("Verified the public portfolio and its downloadable PDF.")
 
 
 def targets(text):
@@ -59,6 +80,7 @@ def main():
     sources = {case["project"]: case["sources"] for case in entries}
     if not projects or len(sources) != len(entries) or set(sources) != set(projects):
         raise ValueError("Check that the public project list and the casebook agree")
+    check_showcase(set(projects), book)
     for repo, paths in projects.items():
         paths.update(sources[repo])
         result = public_json(f"{repo}/git/trees/main?recursive=1")

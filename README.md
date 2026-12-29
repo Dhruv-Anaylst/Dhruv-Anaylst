@@ -1,6 +1,6 @@
-[![Dhruv Agnihotri • IT audit, data analytics and applied machine learning](https://raw.githubusercontent.com/Dhruv-Anaylst/Dhruv-Anaylst/main/portfolio/cover.svg)](https://github.com/Dhruv-Anaylst/Dhruv-Anaylst/blob/main/portfolio/Dhruv-Agnihotri-Projects.pdf)
+[![Dhruv Agnihotri • IT audit, data analytics and applied machine learning](https://raw.githubusercontent.com/Dhruv-Anaylst/Dhruv-Anaylst/main/portfolio/cover.svg)](https://dhruvagnihotri.cv/projects/)
 
-**[Explore 11 projects in one PDF](https://github.com/Dhruv-Anaylst/Dhruv-Anaylst/blob/main/portfolio/Dhruv-Agnihotri-Projects.pdf)** · [Portfolio](https://dhruvagnihotri.cv/) · [LinkedIn](https://linkedin.com/in/dhruv-analyst)
+**[Explore 11 interactive projects](https://dhruvagnihotri.cv/projects/)** · [PDF casebook](https://github.com/Dhruv-Anaylst/Dhruv-Anaylst/blob/main/portfolio/Dhruv-Agnihotri-Projects.pdf) · [Résumé](https://dhruvagnihotri.cv/resume.pdf) · [LinkedIn](https://linkedin.com/in/dhruv-analyst)
 
 I use Python and SQL to investigate discrepancies, test assumptions and explain which decisions the evidence supports. I have a BCA and I’m studying software engineering in an MCA program. I’m open to entry-level roles in IT audit, analytics and applied ML.
 
