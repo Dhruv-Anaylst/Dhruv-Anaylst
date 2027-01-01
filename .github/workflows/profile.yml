@@ -13,4 +13,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - run: python3 .github/scripts/check_profile.py
+      - name: Test case mapping and the reconciliation figure offline
+        run: python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Check public repositories and downloads as a signed-out visitor
+        run: python3 -B .github/scripts/check_profile.py
